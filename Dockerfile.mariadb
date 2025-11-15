@@ -1,0 +1,8 @@
+# Imagem base do MariaDB
+FROM mariadb:latest
+
+# Copiar o script de inicialização
+COPY ./database/init.sql /docker-entrypoint-initdb.d/
+
+# O script será executado automaticamente na primeira inicialização
+
